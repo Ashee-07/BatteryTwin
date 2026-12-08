@@ -29,3 +29,10 @@ local.properties
 # Native build files
 .externalNativeBuild/
 .cxx/
+
+# Additional generated files
+.kotlin/
+*.log
+*.aab
+*.apk
+output-metadata.json
