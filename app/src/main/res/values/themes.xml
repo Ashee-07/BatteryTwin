@@ -1,0 +1,17 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme. -->
+    <style name="Base.Theme.BatteryTwin" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="android:windowBackground">@color/black</item>
+        <item name="android:statusBarColor">#293325</item> <!-- Matching Night color -->
+        <item name="android:navigationBarColor">#293325</item>
+    </style>
+
+    <style name="Theme.BatteryTwin" parent="Base.Theme.BatteryTwin" />
+
+    <!-- Splash Screen Theme: Solid background, NO LOGO for seamless handoff to custom loader -->
+    <style name="Theme.App.Starting" parent="Theme.SplashScreen">
+        <item name="windowSplashScreenBackground">#293325</item>
+        <item name="windowSplashScreenAnimatedIcon">@drawable/transparent_pixel</item>
+        <item name="postSplashScreenTheme">@style/Theme.BatteryTwin</item>
+    </style>
+</resources>

@@ -1,0 +1,22 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Center of adaptive icon is 54,54. Safe area is roughly 66dp diameter (approx 72 viewport units) -->
+
+    <!-- Black Rounded Square Body -->
+    <path
+        android:fillColor="#000000"
+        android:pathData="M24,24h60c5,0 10,5 10,10v40c0,5 -5,10 -10,10h-60c-5,0 -10,-5 -10,-10v-40c0,-5 5,-10 10,-10z" />
+
+    <!-- White Letter B -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M40,36h14c6,0 10,3 10,8c0,3.5 -2,6.5 -5,7.5c4,1 6,4 6,8.5c0,6 -4.5,10 -11,10h-14v-34z M48,42v8h5c3,0 4,-1.5 4,-4s-1,-4 -4,-4h-5z M48,56v10h6c3.5,0 5,-1.5 5,-5s-1.5,-5 -5,-5h-6z" />
+
+    <!-- Green Indicator Dot (matching background color) -->
+    <path
+        android:fillColor="#12FF32"
+        android:pathData="M80,36a6,6 0 1,1 -12,0a6,6 0 1,1 12,0" />
+</vector>
